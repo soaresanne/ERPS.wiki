@@ -1,8 +1,8 @@
 Modelo de caso de uso 
 # TITULO
 
-### HOME
-# Nome
+### NOME
+{Nome}
 
 ### DESCRIÇÃO
 {Descrição}
