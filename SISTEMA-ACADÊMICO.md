@@ -4,3 +4,5 @@
 [Cadastrar Disciplina](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Disciplina)
 
 [Cadastrar Turma](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Turmas)
+
+[Cadastrar Professor]()
