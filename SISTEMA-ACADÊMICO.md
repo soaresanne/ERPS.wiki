@@ -5,4 +5,4 @@
 
 [Cadastrar Turma](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Turmas)
 
-[Cadastrar Professor]()
+[Cadastrar Professor](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Professor)
