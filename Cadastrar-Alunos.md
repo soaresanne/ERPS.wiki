@@ -15,23 +15,34 @@ Efetua o cadastro de alunos
 
 ### PRÉ-CONDIÇÕES
 1. Documentos dos responsáveis, se o aluno for menor de idade. 
+       
        1.1 CPF
+
        1.2 RG
+
        1.3 Certidão de Casamento
+
        1.4 Comprovante de Residência
 
 
 2. Documentação do aluno necessita estar em ordem e apresentado no ato do cadastro/matrícula do aluno.
+       
        1.1 CPF
+
        1.2 RG 
+
        1.3 Diploma do Ensino Médio 
+
        1.4 Comprovante de Residência
+
        1.5 Carteirinha de Vacinação
+
        1.6 Certidão de Nascimento 
+
        1.7
 
-     
 
+     
 ### FLUXO PRINCIPAL
 
 1. Secretária na aba cadastro 
