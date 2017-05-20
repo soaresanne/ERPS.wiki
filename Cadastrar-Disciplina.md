@@ -1,5 +1,5 @@
 ### NOME
-Cadastrar Disciplina
+Cadastrar disciplina
 
 ### DESCRIÇÃO
 Efetua o cadastro de disciplinas
