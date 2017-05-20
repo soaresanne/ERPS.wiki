@@ -104,4 +104,4 @@ Efetua o cadastro de alunos
 
 (RN1){Regra de negócio 1}
 
-1. As alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
+1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
