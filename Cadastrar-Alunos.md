@@ -61,15 +61,15 @@ Efetua o cadastro de alunos
 
 1. Caso precise de alteração no cadastro do aluno: 
 
-      1.1 Administrador autorizado a fazer alterações faz login com o seu usuário.
+       1.1 Administrador autorizado a fazer alterações faz login com o seu usuário. 
 
-      1.2 Administrador faz as alterações necessárias.
+       1.2 Administrador faz as alterações necessárias.
 
-      1.3 Administrador confirma as alterações.
+       1.3 Administrador confirma as alterações.
 
-      1.4 Mensagem de confirmação aparece e usuário Administrador digita sua senha novamente.
+       1.4 Mensagem de confirmação aparece e usuário Administrador digita sua senha novamente.
 
-      1.5 Finaliza e clica na aba Fechar. 
+       1.5 Finaliza e clica na aba Fechar. 
       
 
 
@@ -79,25 +79,25 @@ Efetua o cadastro de alunos
 
 1. Aluno
 
-     1.1 Nome
+        1.1 Nome
 
-     1.2 Data de Nascimento
+        1.2 Data de Nascimento
 
-     1.3 Endereço
+        1.3 Endereço
 
-     1.4 Telefone Residencial e Celular 
+        1.4 Telefone Residencial e Celular 
 
-     1.5 Número do RG
+        1.5 Número do RG
 
-     1.6 Número do CPF 
+        1.6 Número do CPF 
   
-     1.7 Curso
+        1.7 Curso
 
-     1.8 Ano de Início - Previsão de Término
+        1.8 Ano de Início - Previsão de Término
 
-     1.9 Bolsista SIM () NÃO ()
+        1.9 Bolsista SIM () NÃO ()
 
-     1.10 Tipo da bolsa
+        1.10 Tipo da bolsa
 
 
 ### REGRAS DE NEGÓCIO
