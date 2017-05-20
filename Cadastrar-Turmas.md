@@ -1,54 +1,61 @@
-Modelo de caso de uso 
-# TITULO
-
 ### NOME
-{Nome}
+Cadastrar turmas 
 
 ### DESCRIÇÃO
-{Descrição}
+Efetua o cadastro de turmas
 
 ### ATORES
 
-1. {Ator 1}
+1. Secretária 
 
-2. {Ator 2} 
-
-3. {Ator 3} 
+2. Administrador 
 
 
 ### PRÉ-CONDIÇÕES
-1. { Pré condição 1}
+1. Uma turma não pode conter menos de 15 alunos.
 
 ### FLUXO PRINCIPAL
 
-1.{Passo 1}
+1. Secretária clica na aba cadastrar turmas.
 
-2.{Passo 2}
+2. Secretária preenche o nome da cada aluno.
 
-3.{Passo 3}
+3. Secretária preenche o nome de cada professor.
 
-4.{Passo 4}
+4. Secretária preenche o horário das aulas.
+
+5. Secretária clica na aba fechar e finaliza o programa.
+
 
 ### FLUXOS ALTERNATIVOS
 
 **(A1){Fluxo alternativo}**
 
-1.{Passo 1}
+1. Se for necessário alterações:
+         
+       1.1 Secretária realiza as alterações.
 
-2.{Passo 2}
-
-3.{Passo 3}
+       1.2 Email automático é enviado ao administrador.
+       
+       1.3 Administrador aceita as alterações e confirma.
+ 
+       1.4 Administrador clica em finalizar para fechar o programa.
 
 ### ESTRUTURA DE DADOS 
 
 **(Estrutura)**
 
-1.{Campo 1}
+1. Número da turma
 
-2.{Campo 2}
+2. Quantidade de alunos matriculados na turma
 
-3.{Campo 3}
+3. Nome dos alunos
+
+4. Nome dos professores
+
 
 ### REGRAS DE NEGÓCIO
 
 (RN1){Regra de negócio 1}
+
+1. As turmas são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
