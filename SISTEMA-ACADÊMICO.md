@@ -8,3 +8,5 @@
 [Cadastrar Professor](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Professor)
 
 [Cadastrar Responsáveis](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Respons%C3%A1veis)
+
+## Acadêmico 
