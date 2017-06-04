@@ -46,6 +46,9 @@ Efetua e enturmação de alunos
 
          1.5 Finaliza e clica na aba Fechar. 
 
+2. Gerar mensalidade dos alunos.
+ 
+         1.1
 
 ### ESTRUTURA DE DADOS 
 
