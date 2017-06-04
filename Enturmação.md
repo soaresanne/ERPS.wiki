@@ -36,15 +36,15 @@ Efetua e enturmação de alunos
 
 1. Caso precise de alteração no processo de enturmação:
 
-      1.1 Administrador autorizado a fazer alterações faz login com o seu usuário. 
+         1.1 Administrador autorizado a fazer alterações faz login com o seu usuário. 
 
-      1.2 Administrador faz as alterações necessárias.
+         1.2 Administrador faz as alterações necessárias.
 
-      1.3 Administrador confirma as alterações.
+         1.3 Administrador confirma as alterações.
 
-      1.4 Mensagem de confirmação aparece e usuário Administrador digita sua senha novamente.
+         1.4 Mensagem de confirmação aparece e usuário Administrador digita sua senha novamente.
 
-      1.5 Finaliza e clica na aba Fechar. 
+         1.5 Finaliza e clica na aba Fechar. 
 
 
 ### ESTRUTURA DE DADOS 
