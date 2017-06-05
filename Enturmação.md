@@ -47,19 +47,23 @@ Efetua e enturmação de alunos
          1.5 Finaliza e clica na aba Fechar. 
 
 2. Gerar mensalidade dos alunos.
+         
+         1.1 Nome do aluno.
+         1.2 Data emissão do boleto
+         1.3 Data vencimento do boleto
+         1.4 Valor da mensalidade 
  
-         1.1
-
+        
 ### ESTRUTURA DE DADOS 
 
 **(Estrutura)**
 
-1. 
+1. Turma Cadastrada 
 
-2.
+2. Enturmação
 
-3.{Campo 3}
+3. Alunos 
 
-### REGRAS DE NEGÓCIO
+4. Professor 
 
-1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
+
