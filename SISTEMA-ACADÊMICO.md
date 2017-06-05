@@ -11,3 +11,5 @@
 
 ## Acadêmico 
 [Enturmação](https://github.com/soaresanne/ERPS/wiki/Enturma%C3%A7%C3%A3o)
+
+[Mensalidade](https://github.com/soaresanne/ERPS/wiki/Mensalidade)
