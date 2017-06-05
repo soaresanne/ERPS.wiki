@@ -32,9 +32,9 @@ Efetua e enturmação de alunos
 
 ### FLUXOS ALTERNATIVOS
 
-**(A1){Fluxo alternativo}**
 
-1. Caso precise de alteração no processo de enturmação:
+
+(A1). Caso precise de alteração no processo de enturmação:
 
          1.1 Administrador autorizado a fazer alterações faz login com o seu usuário. 
 
@@ -56,7 +56,6 @@ Efetua e enturmação de alunos
         
 ### ESTRUTURA DE DADOS 
 
-**(Estrutura)**
 
 1. Turma Cadastrada 
 
