@@ -10,3 +10,4 @@
 [Cadastrar Responsáveis](https://github.com/soaresanne/ERPS/wiki/Cadastrar-Respons%C3%A1veis)
 
 ## Acadêmico 
+[Enturmação](https://github.com/soaresanne/ERPS/wiki/Enturma%C3%A7%C3%A3o)
