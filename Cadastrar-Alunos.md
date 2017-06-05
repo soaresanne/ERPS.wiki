@@ -1,28 +1,28 @@
 
 ### NOME
-Cadastrar aluno 
+Cadastrar aluno.
 
 ### DESCRIÇÃO
-Efetua o cadastro de alunos
+Efetua o cadastro de alunos.
 
 ### ATORES
-1. Secretária
+1. Secretária.
 
-2. Aluno 
+2. Aluno.
 
-3. Administrador 
+3. Administrador.
 
 
 ### PRÉ-CONDIÇÕES
-1. Documentos dos responsáveis, se o aluno for menor de idade. 
+1. Documentos dos responsáveis, se o aluno for menor de idade:
        
-       1.1 CPF
+       1.1 CPF;
 
-       1.2 RG
+       1.2 RG;
 
-       1.3 Certidão de Casamento
+       1.3 Certidão de Casamento;
 
-       1.4 Comprovante de Residência
+       1.4 Comprovante de Residência.
 
 
 2. Documentação do aluno necessita estar em ordem e apresentado no ato do cadastro/matrícula do aluno.
