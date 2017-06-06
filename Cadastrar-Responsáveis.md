@@ -61,4 +61,5 @@ Efetua o cadastro dos responsáveis pelos alunos matriculados.
 
 ### REGRAS DE NEGÓCIO
 (RN1) Já passado do prazo de pagamento, boleto só poderá ser emitido pela agência de cobrança.
-      1.1 Telefone da Agência de Cobrança XXXXX : XXXX - XXXX
+
+                  1.1 Telefone da Agência de Cobrança XXXXX : XXXX - XXXX
