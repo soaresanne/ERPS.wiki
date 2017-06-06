@@ -12,7 +12,7 @@
 ## Acadêmico 
 [Enturmação](https://github.com/soaresanne/ERPS/wiki/Enturma%C3%A7%C3%A3o)
 
-[Mudança de turma] (https://github.com/soaresanne/ERPS/wiki/Mudan%C3%A7a-de-Turma)
+[Mudança de turma](https://github.com/soaresanne/ERPS/wiki/Mudan%C3%A7a-de-Turma)
 
 
 ## Financeiro
