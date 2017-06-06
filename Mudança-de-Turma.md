@@ -10,10 +10,11 @@ Efetua a mudança de turma dos alunos.
 2. Administrador.
 
 ### PRÉ-CONDIÇÕES
-1. O aluno não deve conter mensalidades em atraso. 
+1. Secretária deve cancelar a enturmação anterior do aluno;
+
+2. Secretária deve cancelar as mensalidades vinculadas do aluno.
 
 ### FLUXO PRINCIPAL
-
 1. Secretária ou Administrador clica na aba Turmas;
 
 2. Dentro da aba Turmas, o usuário clica no aluno que irá mudar de turma (sendo pedido do administrador ou do próprio aluno);
@@ -24,6 +25,14 @@ Efetua a mudança de turma dos alunos.
 
 ### FLUXOS ALTERNATIVOS
 (A1) Se a turma somar 56 alunos, incluindo este selecionado. Exibir mensagem de "Quantidade de alunos permitidos foi ultrapassado". 
+
+(A2) Gerar Mensalidades:
+         
+              1.1 Secretária clica na aba Gerar Mensalidade;
+
+              1.2 Secretária clica em Imprimir Carnê ou clica na aba Enviar E-mail;
+
+              1.3 Secretária finaliza o processo e clica em Ok.
 
 ### ESTRUTURA DE DADOS 
 1. Turma atual; 
