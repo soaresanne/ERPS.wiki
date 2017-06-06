@@ -5,7 +5,6 @@ Mensalidade.
 Gera o valor da mensalidade dos alunos. 
 
 ### ATORES
-
 1. Secretária.
 
 2. Administrador.
@@ -15,7 +14,6 @@ Gera o valor da mensalidade dos alunos.
 1. Não existe nenhuma pré-condição para este método. 
 
 ### FLUXO PRINCIPAL
-
 1. Secretária clica na aba Gerar Mensalidade;
 
 2. Secretária clica em Imprimir Carnê ou clica na aba Enviar E-mail;
@@ -24,14 +22,13 @@ Gera o valor da mensalidade dos alunos.
 
 
 ### FLUXOS ALTERNATIVOS
-
 (A1) Usuário deve escolher se deseja imprimir o carnê do aluno ou se deseja enviá-lo por e-mail:
      
              1.1 No final do processo de Gerar Mensalidades, a secretária clica em Imprimir Carnê OU Enviar Email;
           
              1.2 Finaliza e encerra a atividade.
 
-(A2) Mudanças de valor. Apenas o Administrador pode fazê-las:
+(A2) Mudanças de valor na mensalidade. Apenas o Administrador pode fazê-las:
 
             1.1 Administrador autorizado a fazer alterações faz login com o seu usuário;
 
@@ -60,3 +57,5 @@ Gera o valor da mensalidade dos alunos.
 (RN1) A mensalidade deve ser gerada de forma anual para cada aluno.
 
 (RN2) A mensalidade deve ser gerada de forma igual para todos os alunos referente ao valor do seu curso. Exceto aos alunos bolsistas, sendo assim: O sistema deve automaticamente gerar o valor correto da mensalidade de bolsista. 
+
+(RN3) Se passado do vencimento, quando o usuário for abrir o link do boleto. Aparecerá uma mensagem de "Boleto não encontrado" e o número de telefone da Agência de Cobrança. 
