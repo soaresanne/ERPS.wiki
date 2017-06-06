@@ -13,7 +13,7 @@ Efetua o cadastro de turmas.
 ### PRÉ-CONDIÇÕES
 1. Uma turma não pode conter menos de 15 alunos.
 
-2, Uma turma não pode conter mais que 55 alunos. 
+2. Uma turma não pode conter mais que 55 alunos. 
 
 ### FLUXO PRINCIPAL
 1. Secretária clica na aba cadastrar turmas;
