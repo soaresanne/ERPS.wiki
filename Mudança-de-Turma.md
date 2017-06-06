@@ -1,31 +1,24 @@
-Modelo de caso de uso 
-# TITULO
-
 ### NOME
-{Nome}
+Mudança de turma.
 
 ### DESCRIÇÃO
-{Descrição}
+Efetua a mudança de turma dos alunos. 
 
 ### ATORES
+1. Secretária.
 
-1. {Ator 1}
-
-2. {Ator 2} 
-
-3. {Ator 3} 
-
+2. Administrador.
 
 ### PRÉ-CONDIÇÕES
-1. { Pré condição 1}
+1. O aluno não deve conter mensalidades em atraso. 
 
 ### FLUXO PRINCIPAL
 
-1.{Passo 1}
+1. Secretária clica na aba Turmas. 
 
-2.{Passo 2}
+2. Dentro da aba Turmas, secretária clica no aluno que irá mudar de turma (sendo pedido do administrador ou do próprio aluno).
 
-3.{Passo 3}
+3. 
 
 4.{Passo 4}
 
