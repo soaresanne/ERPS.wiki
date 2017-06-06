@@ -34,6 +34,8 @@ Efetua a mudança de turma dos alunos.
 
               1.3 Secretária finaliza o processo e clica em Ok.
 
+(A3) Usuário deve escolher se deseja imprimir o carnê do aluno ou se deseja enviá-lo por e-mail.
+
 ### ESTRUTURA DE DADOS 
 1. Turma atual; 
 
