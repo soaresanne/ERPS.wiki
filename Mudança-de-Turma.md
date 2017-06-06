@@ -14,34 +14,24 @@ Efetua a mudança de turma dos alunos.
 
 ### FLUXO PRINCIPAL
 
-1. Secretária clica na aba Turmas. 
+1. Secretária ou Administrador clica na aba Turmas;
 
-2. Dentro da aba Turmas, secretária clica no aluno que irá mudar de turma (sendo pedido do administrador ou do próprio aluno).
+2. Dentro da aba Turmas, o usuário clica no aluno que irá mudar de turma (sendo pedido do administrador ou do próprio aluno);
 
-3. 
+3. Usuário seleciona a opção Mudar de Turma;
 
-4.{Passo 4}
+4. Usuário seleciona a turma desejada e finaliza o processo. 
 
 ### FLUXOS ALTERNATIVOS
-
-**(A1){Fluxo alternativo}**
-
-1.{Passo 1}
-
-2.{Passo 2}
-
-3.{Passo 3}
+(A1) Se a turma somar 56 alunos, incluindo este selecionado. Exibir mensagem de "Quantidade de alunos permitidos foi ultrapassado". 
 
 ### ESTRUTURA DE DADOS 
+1. Turma atual; 
 
-**(Estrutura)**
+2. Código da turma atual;
 
-1.{Campo 1}
+3. Turma Futura;
 
-2.{Campo 2}
+4. Código da turma futura;
 
-3.{Campo 3}
-
-### REGRAS DE NEGÓCIO
-
-(RN1){Regra de negócio 1}
+5. Nome do aluno. 
