@@ -6,7 +6,7 @@ Manter a ficha financeira dos alunos.
 
 ### ATORES
 
-1. Responsável financeiro.
+1. Responsáveis financeiros.
 
 ### PRÉ-CONDIÇÕES
 1. Não existe nenhuma pré-condição para este método. 
