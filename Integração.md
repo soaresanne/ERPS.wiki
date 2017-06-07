@@ -1,54 +1,32 @@
-Modelo de caso de uso 
-# TITULO
-
 ### NOME
-{Nome}
+Integração 
 
 ### DESCRIÇÃO
-{Descrição}
+Realiza a integração entre o sistema da empresa e o extrato disponibilizado pelo banco.
 
 ### ATORES
-
-1. {Ator 1}
-
-2. {Ator 2} 
-
-3. {Ator 3} 
-
+1. Responsáveis financeiros.
 
 ### PRÉ-CONDIÇÕES
-1. { Pré condição 1}
+1. Não existe nenhuma pré-condição para este método. 
 
 ### FLUXO PRINCIPAL
+1. Usuário clica na aba Integração; 
 
-1.{Passo 1}
+2. Usuário clica na opção Mostrar Extrato disponibilizado pelo banco;
 
-2.{Passo 2}
+3. Usuário clica com o botão direito do mouse e seleciona a opção Fazer integração com o Sistema;
 
-3.{Passo 3}
+4. Usuário finaliza o processo e aparecerá uma mensagem perguntando se o usuário deseja imprimir o relatório de consolidação bancária. 
 
-4.{Passo 4}
-
-### FLUXOS ALTERNATIVOS
-
-**(A1){Fluxo alternativo}**
-
-1.{Passo 1}
-
-2.{Passo 2}
-
-3.{Passo 3}
 
 ### ESTRUTURA DE DADOS 
+1. Extrato do banco (Extrato detalhado);
 
-**(Estrutura)**
+2. Integração;
 
-1.{Campo 1}
+3. Realizar integração;
 
-2.{Campo 2}
+4. Alterar integração;
 
-3.{Campo 3}
-
-### REGRAS DE NEGÓCIO
-
-(RN1){Regra de negócio 1}
+5; Excluir integração. 
