@@ -21,3 +21,5 @@
 [Ficha Financeira](https://github.com/soaresanne/ERPS/wiki/Ficha-Financeira)
 
 [Integração](https://github.com/soaresanne/ERPS/wiki/Integra%C3%A7%C3%A3o)
+
+[Pagamento de Mensalidade] (https://github.com/soaresanne/ERPS/wiki/Pagamento-de-Mensalidade)
