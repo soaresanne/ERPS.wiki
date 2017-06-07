@@ -5,7 +5,7 @@ Pagamento de Mensalidade.
 Efetua a baixa do pagamento de mensalidade do aluno no Sistema Acadêmico. 
 
 ### ATORES
-1. Responsável Financeiro; 
+1. Responsável Financeiro. 
 
 ### PRÉ-CONDIÇÕES
 1. O boleto não deve estar vencido. 
