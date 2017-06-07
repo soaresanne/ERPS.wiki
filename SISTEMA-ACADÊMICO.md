@@ -17,3 +17,4 @@
 
 ## Financeiro
 [Gerar Mensalidade](https://github.com/soaresanne/ERPS/wiki/Gerar-Mensalidade)
+[Ficha Financeira](https://github.com/soaresanne/ERPS/wiki/Ficha-Financeira)
