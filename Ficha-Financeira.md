@@ -6,7 +6,7 @@ Manter a ficha financeira dos alunos.
 
 ### ATORES
 
-1. Responsável financeiro
+1. Responsável financeiro.
 
 ### PRÉ-CONDIÇÕES
 1. Não existe nenhuma pré-condição para este método. 
@@ -31,9 +31,6 @@ Manter a ficha financeira dos alunos.
 (A3) Se o aluno for bolsista, na Estrutura de Dados, complementar com Tipo da Bolsa, Descrição, e Valor da Bolsa.
 
 ### ESTRUTURA DE DADOS 
-
-**(Estrutura)**
-
 1. Nome do aluno/ Nome responsável financeiro;
 
 2. Ficha financeira do aluno;
