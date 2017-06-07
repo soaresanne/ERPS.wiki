@@ -29,4 +29,4 @@ Realiza a integração entre o sistema da empresa e o extrato disponibilizado pe
 
 4. Alterar integração;
 
-5; Excluir integração. 
+5. Excluir integração. 
