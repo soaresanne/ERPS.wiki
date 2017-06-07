@@ -14,11 +14,13 @@ Gera o valor da mensalidade dos alunos.
 1. Não existe nenhuma pré-condição para este método. 
 
 ### FLUXO PRINCIPAL
-1. Secretária clica na aba Gerar Mensalidade;
+1. Secretária clica no aluno que deseja alterar a mensalidade ou seleciona todos de uma vez.
 
-2. Secretária clica em Imprimir Carnê ou clica na aba Enviar E-mail;
+2. Secretária clica na aba Gerar Mensalidade;
 
-3. Secretária finaliza o processo e clica em Ok. 
+3. Secretária clica em Imprimir Carnê ou clica na aba Enviar E-mail;
+
+4. Secretária finaliza o processo e clica em Ok. 
 
 
 ### FLUXOS ALTERNATIVOS
